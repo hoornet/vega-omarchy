@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "com.veganostr.vega",
+  "name": "Vega for Omarchy",
+  "version": "0.1.0",
+  "author": "Jure Sršen (hoornet)",
+  "license": "MIT",
+  "description": "Write a Nostr note from the bar: a pen that opens Vega's compose box, starting Vega if it is not running. Right-click brings Vega forward.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Vega",
+    "description": "A pen that opens Vega's compose box.",
+    "category": "Social",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

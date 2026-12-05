@@ -1,0 +1,5 @@
+{
+  "tooltip": "Write a note in Vega (right-click opens Vega)",
+  "missing.title": "Vega isn't installed",
+  "missing.body": "Get it from veganostr.com, then click the pen again."
+}
