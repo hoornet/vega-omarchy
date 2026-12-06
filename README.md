@@ -1,6 +1,10 @@
 # Vega for Omarchy
 
+![Click the pen in the Omarchy bar to write a Nostr note in Vega](preview.png)
+
 A pen in your Omarchy bar for [Vega](https://veganostr.com), the Nostr desktop client.
+Vega is free and open source: notes, long-form articles, Lightning zaps and podcasts, with
+your key kept in the system keychain.
 
 - **Click** to open Vega's compose box and write a note. If Vega is not running, it starts.
 - **Right-click** to bring Vega forward, on whatever workspace it is on.
@@ -11,7 +15,12 @@ requests, nothing written to your config.
 ## Requirements
 
 Vega 0.17.0 or later. Earlier versions start a second copy of Vega instead of handing the
-request to the one that is running.
+request to the one that is running. Get Vega from [veganostr.com](https://veganostr.com) or
+the AUR:
+
+```bash
+yay -S vega-nostr
+```
 
 ## Install
 

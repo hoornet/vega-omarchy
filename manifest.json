@@ -2,10 +2,10 @@
   "schemaVersion": 1,
   "id": "com.veganostr.vega",
   "name": "Vega for Omarchy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "author": "Jure Sršen (hoornet)",
   "license": "MIT",
-  "description": "Write a Nostr note from the bar: a pen that opens Vega's compose box, starting Vega if it is not running. Right-click brings Vega forward.",
+  "description": "A pen in your Omarchy bar for Vega, the Nostr desktop client. Click it to write a note in Vega's compose box (Vega starts if it isn't running); right-click brings Vega forward. Needs Vega 0.17.0 or later from veganostr.com.",
   "kinds": [
     "bar-widget"
   ],
